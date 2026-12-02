@@ -1,0 +1,20 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# Document processing and OCR
+pymupdf
+python-docx
+beautifulsoup4
+markdown
+pytesseract
+Pillow
+
+# RAG and vector database
+tiktoken
+chromadb
+
+# LLM integration
+openai
